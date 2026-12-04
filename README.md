@@ -1,8 +1,8 @@
 # Seven-Day Desk-Break Plan
 
-[![make.fun bounty](https://make.fun/badge/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309)
-[![rank](https://make.fun/badge/rank/liubo2002/makefun-desk-break.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309)
-[![reward](https://make.fun/badge/reward/liubo2002/makefun-desk-break.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![make.fun · u-kiencx-seven-day-desk-break-plan-ca8b5309](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![rank](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/liubo2002/makefun-desk-break/rank.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![reward](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/liubo2002/makefun-desk-break/reward.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
 
 Entry for the [Seven-Day Desk-Break Plan](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309) competition on make.fun.
 
